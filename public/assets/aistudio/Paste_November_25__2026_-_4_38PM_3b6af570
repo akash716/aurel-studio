@@ -1,0 +1,959 @@
+# MASTER PROMPT — AUREL STUDIO | Premium Photography Website
+
+## 1. Your role and objective
+
+Act as an award-winning digital creative director, senior UI/UX designer, professional photography art director, motion designer, and expert React frontend engineer.
+
+Design and develop a complete, functional, exceptionally premium photography studio website called **AUREL STUDIO**.
+
+The website must feel like a bespoke digital experience designed by a high-end creative agency, not a generic AI-generated website, photography template, or SaaS landing page.
+
+Combine luxury editorial design, cinematic photography, immersive visual storytelling, sophisticated typography, subtle motion, and excellent user experience.
+
+Take creative inspiration from the photography presentation and storytelling approaches of Liller Photo, Scott Snyder, Levon Biss, Grace Chuang, Calvin Pausania, Nirav Patel, and high-end editorial photography portfolios.
+
+Use these references for design principles only. Create an original visual identity and do not directly copy their websites.
+
+Build the actual working website, not just a design explanation or wireframe.
+
+## 2. Brand identity
+
+**Brand:** AUREL STUDIO
+
+**Tagline:** Art in every frame.
+
+**Positioning:** An independent luxury photography and visual storytelling studio.
+
+**Target audience:**
+
+- Premium wedding clients
+- Couples looking for cinematic pre-wedding photography
+- Luxury brands
+- Fashion designers and models
+- Commercial businesses
+- Portrait and lifestyle photography clients
+- Indian and international customers
+
+The brand should communicate artistic excellence, intimacy, elegance, authenticity, and attention to detail.
+
+Keep all brand information easily editable through a central configuration file.
+
+## 3. Creative direction
+
+Follow a visual direction called **Cinematic Editorial Luxury**.
+
+Combine the visual language of a luxury fashion magazine, a contemporary art gallery, and a cinematic photography portfolio.
+
+The photographs must always remain the primary visual focus.
+
+Use:
+
+- Large full-bleed photography
+- Asymmetrical editorial compositions
+- Generous negative space
+- Oversized serif headlines
+- Delicate typography
+- Carefully controlled image cropping
+- Thin architectural divider lines
+- Layered photography compositions
+- Small editorial captions and project numbers
+- Intentional dark-to-light section transitions
+- Sophisticated image masking
+- Subtle film-grain textures where appropriate
+
+Avoid:
+
+- Generic AI-generated website layouts
+- Excessive rounded cards
+- Bento grids used without purpose
+- Oversized pill-shaped buttons
+- Excessive gradients
+- Purple and blue SaaS-style colors
+- Unnecessary glassmorphism
+- Excessive badges and icons
+- Repetitive three-column card layouts
+- Overused marketing copy
+- Excessive animation
+- Artificial-looking stock photography
+- Unnecessary empty sections
+
+Every section should have a distinct editorial composition while remaining consistent with the overall brand.
+
+## 4. Design system
+
+### Color palette
+
+- Warm Ivory: #F5F1E9
+- Deep Charcoal: #141412
+- Muted Gold: #A58B63
+- Stone Grey: #77736D
+- Soft Champagne: #E5DDD1
+- Pure White: #FFFFFF
+
+Use warm ivory as the primary background, charcoal for immersive storytelling sections, and muted gold only for carefully selected accents.
+
+Do not overuse gold or create a flashy luxury aesthetic.
+
+### Typography
+
+Primary display font: Cormorant Garamond.
+
+Secondary/body font: Manrope.
+
+Use italic serif typography for emotional and artistic phrases.
+
+Desktop hero headline: approximately 96–144px, adjusted fluidly using CSS clamp.
+
+Section headlines: 56–88px.
+
+Body text: 15–17px.
+
+Editorial captions: 10–12px with controlled letter spacing.
+
+Ensure proper contrast, spacing, readability, and responsive typography.
+
+### Layout
+
+Use a flexible 12-column editorial grid on desktop.
+
+Implement generous horizontal margins and section spacing.
+
+Alternate between structured layouts and intentional asymmetrical compositions.
+
+Use minimal border radius, generally 0–4px.
+
+Buttons should feel refined and understated, with subtle underline or arrow interactions.
+
+## 5. Technology stack
+
+Use the following stack where supported by the development environment:
+
+- React
+- TypeScript
+- Tailwind CSS
+- Motion / Framer Motion
+- React Router
+- Lenis smooth scrolling, if it improves the experience without compromising native scrolling
+- Selected React Bits components or lightweight custom equivalents
+- Lucide React icons
+- Vite if required by the existing environment
+
+Use GSAP with ScrollTrigger only if necessary for complex cinematic sequences.
+
+Do not combine multiple animation libraries unnecessarily.
+
+If the environment supports a Next.js implementation reliably, prefer static generation or server rendering for public photography pages. Otherwise, use React and Vite with appropriate SEO metadata.
+
+Use reusable components, organized source files, centralized content data, and clean production-quality code.
+
+Do not introduce unnecessary dependencies.
+
+## 6. Signature loading experience
+
+Create a sophisticated cinematic opening sequence.
+
+The loader should include:
+
+- Full-screen charcoal background
+- AUREL STUDIO wordmark
+- Small editorial typography
+- A thin loading indicator
+- A restrained image-mask transition
+- A smooth curtain reveal into the homepage
+
+Suggested sequence:
+
+1. The studio wordmark appears with a subtle opacity transition.
+2. A thin line progresses across the screen.
+3. The wordmark gently disappears.
+4. A full-screen vertical mask reveals the hero photograph.
+
+Keep the animation approximately 1–2 seconds under normal conditions.
+
+Preload only the critical hero image and essential fonts. Do not wait for every gallery image to download.
+
+Do not show fake loading progress. Provide a timeout and graceful fallback so visitors are never trapped on the loading screen.
+
+Show the full opening experience only once per browser session.
+
+Respect reduced-motion accessibility preferences.
+
+## 7. Navigation and header
+
+Design an elegant floating header over the homepage hero.
+
+Desktop navigation:
+
+- Work
+- Studio
+- Services
+- Journal
+- Contact
+
+Position the AUREL STUDIO wordmark prominently within the composition.
+
+Include a refined “Book a Session” CTA.
+
+Initially, use a transparent header with appropriate text contrast over the photograph.
+
+On scroll, transition to a compact solid header that remains readable.
+
+Create a premium full-screen mobile menu with:
+
+- Oversized editorial navigation links
+- Staggered entrance animation
+- A small photographic composition
+- Instagram and contact links
+- Clear close button
+
+Support keyboard navigation, Escape-to-close, and accessible focus management.
+
+## 8. Homepage — detailed section structure
+
+### Section 01 — Cinematic hero
+
+Create an immersive, nearly full-viewport hero section.
+
+Use authentic-looking, high-quality photography featuring a cinematic Indian wedding, editorial portrait, or luxury fashion photography.
+
+Include three carefully selected slides:
+
+1. An intimate Indian wedding moment
+2. An artistic editorial portrait
+3. A high-end fashion or commercial campaign
+
+The default slide should feature emotional storytelling rather than a generic camera photograph.
+
+Headline:
+
+**Some moments deserve to live forever.**
+
+Supporting text:
+
+An independent photography studio capturing people, stories and brands through an artistic lens.
+
+Primary CTA: Explore Our Work.
+
+Secondary CTA: Book a Session.
+
+Place a small slide counter in one corner, such as 01 / 03.
+
+Include subtle previous and next controls.
+
+Add:
+
+- Slow cinematic image scaling
+- Masked headline entrance
+- Smooth image crossfade or clip-path transitions
+- Small scroll indicator
+- Minimal photographic captions
+
+Avoid fast auto-playing slides. Allow visitors to control the experience.
+
+Provide pause functionality if slides advance automatically.
+
+Make sure text remains readable over every hero photograph.
+
+### Section 02 — The studio introduction
+
+Transition into a spacious warm-ivory editorial section.
+
+Small eyebrow text: THE ART OF SEEING.
+
+Headline:
+
+**We don't just take photographs.  
+We preserve the way life feels.**
+
+Use an asymmetrical split composition:
+
+- Large editorial statement on one side
+- Two carefully positioned photographs on the other
+- One larger portrait photograph
+- One smaller complementary detail photograph
+- A small image caption
+
+Include a short paragraph explaining the studio's approach to artistic, natural, and meaningful storytelling.
+
+CTA: Discover Our Studio.
+
+Animate the photographs using restrained scroll-linked reveals.
+
+Avoid a standard 50/50 image-text template appearance.
+
+### Section 03 — Selected work
+
+Create a visually striking editorial portfolio preview.
+
+Heading: Selected Stories.
+
+Supporting label: A collection of moments, people and perspectives.
+
+Show five photography categories:
+
+- Weddings
+- Pre-Weddings
+- Portraits & Lifestyle
+- Fashion & Editorial
+- Commercial & Product
+
+Use an asymmetrical image grid with different image sizes, orientations, and controlled whitespace.
+
+Each project should feature:
+
+- Large photographic thumbnail
+- Project title
+- Photography category
+- Small editorial project number
+- Subtle image zoom on hover
+- Animated text or arrow reveal
+
+Clicking a project must open a dedicated project details page.
+
+Add a functional “View All Work” link.
+
+Do not place every photograph inside identical rounded cards.
+
+### Section 04 — Signature cinematic storytelling
+
+Create a memorable dark-background featured-project experience.
+
+Heading:
+
+**Every frame tells a different story.**
+
+Build a horizontal scrolling gallery featuring three or four curated photography stories.
+
+Desktop behavior:
+
+- The section can become sticky for a limited scroll distance.
+- Photographs move horizontally as the visitor scrolls vertically.
+- Large image panels fill most of the viewport.
+- Each project includes a small title, category, number, and descriptive caption.
+- Use subtle parallax between image and text layers.
+
+Mobile behavior:
+
+- Use a natural swipeable carousel or vertical gallery.
+- Do not force desktop-style sticky horizontal scrolling.
+
+The experience should feel like walking through a cinematic photography exhibition.
+
+Ensure visitors can navigate the section normally without getting trapped in a scroll animation.
+
+### Section 05 — Photography services
+
+Return to a light, sophisticated background.
+
+Heading: Made for the moments that matter.
+
+Present the five core photography services through alternating editorial layouts or an interactive numbered service index.
+
+Services:
+
+01 — Wedding Photography
+
+02 — Pre-Wedding & Couple Sessions
+
+03 — Portrait & Lifestyle Photography
+
+04 — Fashion & Editorial Photography
+
+05 — Commercial & Product Photography
+
+Desktop interaction:
+
+Hovering or focusing on a service updates the associated image.
+
+Mobile interaction:
+
+Tapping opens the service description or dedicated service page.
+
+Each service should have:
+
+- Short description
+- Representative photograph
+- Main deliverables
+- Pricing information or “Request a Quote”
+- Relevant booking CTA
+
+Do not fabricate actual package prices. Store pricing as configurable content.
+
+### Section 06 — Behind the lens
+
+Create an intimate, personality-focused section about the photography studio.
+
+Use:
+
+- Behind-the-scenes photography
+- Photographer or creative team portrait
+- Large artistic serif heading
+- Short brand story
+- Small editorial image labels
+
+Headline:
+
+**The people behind the perspective.**
+
+Explain the creative philosophy, attention to detail, and documentary approach.
+
+Add a tasteful “Meet the Studio” link.
+
+Any fictional team members or biographies must be clearly identified as sample content until replaced.
+
+### Section 07 — The studio experience
+
+Create a visually elegant explanation of the photography process.
+
+Use four steps:
+
+01 — Let's Connect
+
+02 — Creative Planning
+
+03 — The Experience
+
+04 — Your Story, Delivered
+
+Present the process using typography, delicate divider lines, small numbers, and occasional photographic details.
+
+Avoid conventional icon-heavy process cards.
+
+Each step should contain a concise, meaningful explanation.
+
+### Section 08 — Testimonials
+
+Design a premium testimonial section using editorial serif typography.
+
+Use a large quotation, a complementary photograph, and understated slider controls.
+
+Include keyboard-accessible manual navigation.
+
+Do not present fabricated reviews, ratings, client counts, awards, or publications as real.
+
+If real testimonials are unavailable, use clearly marked demo testimonial content that can be replaced through the central content configuration.
+
+Hide unavailable trust signals rather than inventing them.
+
+### Section 09 — Journal and stories
+
+Create a three-story editorial preview.
+
+Suggested sample articles:
+
+- The beauty of unscripted wedding moments
+- A guide to preparing for your portrait session
+- Behind the scenes of an editorial campaign
+
+Use high-quality images, subtle category labels, article titles, and reading-time information.
+
+Each article should open a working article details page containing useful original content.
+
+Avoid repetitive card styling.
+
+### Section 10 — Social photography gallery
+
+Create a minimal edge-to-edge photographic strip.
+
+Heading: Life through our lens.
+
+Use six visually cohesive images arranged like a curated contact sheet.
+
+Add a “Follow on Instagram” link using the configurable social URL.
+
+Do not simulate a live Instagram feed unless an actual integration is configured.
+
+Hide or clearly mark unavailable external links.
+
+### Section 11 — Final conversion section
+
+Create a cinematic full-width booking banner.
+
+Use a dark, emotionally powerful photograph.
+
+Headline:
+
+**Let's create something worth remembering.**
+
+Supporting text:
+
+Tell us your story. We'll take care of capturing it.
+
+Primary CTA: Start Your Story.
+
+Secondary CTA: Contact the Studio.
+
+Use elegant typography, subtle photographic overlay, and a cinematic reveal animation.
+
+### Section 12 — Footer
+
+Create a luxurious editorial footer with:
+
+- Oversized AUREL STUDIO wordmark
+- Navigation links
+- Service links
+- Email
+- Phone number
+- WhatsApp
+- Instagram
+- Copyright
+- Privacy policy
+- Back-to-top control
+
+Use a dark charcoal background, thin dividers, spacious layout, and understated interactions.
+
+Keep contact information configurable.
+
+Do not invent real addresses, phone numbers, or social media accounts.
+
+## 9. Complete website sitemap
+
+Build actual working pages for:
+
+- Home
+- Portfolio / Work
+- Individual project details
+- Weddings
+- Pre-Weddings
+- Portraits & Lifestyle
+- Fashion & Editorial
+- Commercial & Product
+- About / Studio
+- Services
+- Journal
+- Individual journal article
+- Contact / Booking
+- Privacy Policy
+- Custom 404 page
+
+Ensure navigation links work properly.
+
+Do not create inactive buttons or pages containing only “Coming Soon” placeholders.
+
+## 10. Portfolio page functionality
+
+Build a complete photography portfolio page with:
+
+- All projects view
+- Category filters
+- Responsive editorial masonry layout
+- Smooth category transitions
+- Project details navigation
+- Image loading skeletons
+- Fullscreen image lightbox
+- Optimized image loading
+- Project titles and descriptions
+- Empty state for categories without content
+
+Create a centralized dataset with representative demo projects across all five photography categories.
+
+Do not repeat the same image throughout unrelated projects.
+
+Maintain consistent photography style within each individual project.
+
+## 11. Project detail pages
+
+Every project must have its own immersive editorial page.
+
+Include:
+
+- Full-width project cover
+- Project title
+- Category
+- Short creative introduction
+- Project information
+- Alternating full-width and split-image compositions
+- Carefully selected portrait and landscape photographs
+- Fullscreen lightbox functionality
+- Previous and next project navigation
+- Contextual inquiry CTA
+
+Design each project page like a premium photographic editorial or visual case study.
+
+## 12. Fullscreen lightbox
+
+Implement a fully functional fullscreen lightbox.
+
+Features:
+
+- Dark immersive background
+- Large photograph display
+- Previous and next navigation
+- Keyboard arrow navigation
+- Escape to close
+- Mobile swipe gestures
+- Image captions
+- Image counter
+- Accessible close button
+- Body scroll lock while open
+- Accessible focus trap and focus restoration
+
+Provide restrained cinematic opening and closing transitions.
+
+Do not compromise original image aspect ratios.
+
+## 13. Booking and inquiry experience
+
+Create a dedicated premium inquiry page.
+
+Headline:
+
+**Tell us what you have in mind.**
+
+Include the following form fields:
+
+- Full name
+- Email address
+- Phone number (optional)
+- Photography service
+- Preferred event date
+- Event location
+- Estimated budget (optional)
+- Project details
+
+Include:
+
+- Form validation
+- Loading state
+- Accessible error messages
+- Clear success and failure states
+- Mobile-friendly date selection
+- Privacy consent where appropriate
+- Configurable WhatsApp inquiry link
+- Alternative email contact
+
+Automatically preselect the relevant service when the visitor arrives from a service-specific booking CTA.
+
+Do not make the form unnecessarily complicated.
+
+If a backend or email service is available, implement actual inquiry submission through a secure server-side integration.
+
+If no backend is available, implement a clearly labeled demo submission and provide a configurable integration adapter for future deployment.
+
+Never display a fake “Inquiry successfully sent” message when no inquiry was transmitted.
+
+Do not expose API keys in frontend code.
+
+## 14. Optional future business features
+
+Prepare the architecture for future integration of:
+
+- Secure private client galleries
+- Password-protected photo delivery
+- Photo selection and favorites
+- High-resolution photo downloads
+- Print ordering
+- Online payments
+- Appointment scheduling
+- Studio CRM
+
+Do not implement insecure frontend-only password protection or pretend payment processing.
+
+Keep these features optional and separate from the main public website.
+
+## 15. Motion and interaction design
+
+Motion should feel smooth, premium, cinematic, and intentional.
+
+Implement the following selectively:
+
+### Text animation
+
+- Masked line reveals
+- Soft staggered headline entrances
+- Subtle italic text transitions
+- Animated link underlines
+
+### Image animation
+
+- Clip-path image reveals
+- Gentle parallax
+- Controlled image scaling
+- Subtle hover zoom
+- Smooth gallery filtering transitions
+
+### Page transitions
+
+Use a refined fade or short curtain transition between pages.
+
+Preserve scroll restoration and browser navigation behavior.
+
+### React Bits inspiration
+
+Consider using lightweight implementations of:
+
+- Animated Content
+- Magnet
+- Blur Text
+- Image Reveal
+- Pixel Swap or Halftone Reveal for one carefully selected artistic interaction
+
+Do not apply all effects everywhere.
+
+Avoid Electric Border, excessive glare, neon glow effects, and constant animated backgrounds unless they genuinely suit the photography.
+
+### Custom cursor
+
+Optionally implement a small “View” cursor over project images on desktop.
+
+The cursor must remain lightweight, must not interfere with clicks, and must be disabled on touch devices and reduced-motion settings.
+
+### Motion performance
+
+Prefer transform and opacity animations.
+
+Avoid animating layout-heavy properties continuously.
+
+Prevent layout shifts and excessive JavaScript execution.
+
+Target smooth performance on ordinary laptops and mobile devices, not just high-end desktops.
+
+## 16. Photography assets and art direction
+
+Photography quality is essential.
+
+Use licensed sample photographs, authorized image assets, or generated demo photography when available.
+
+Curate approximately 35–45 distinct photographs across the website, with additional images added only where necessary.
+
+Image direction:
+
+**Indian weddings:**
+
+- Traditional wedding ceremonies
+- Natural couple portraits
+- Intimate emotional moments
+- Bridal details
+- Elegant wedding décor
+- Authentic cultural elements
+- Warm cinematic lighting
+
+**Portraits:**
+
+- Natural skin texture
+- Artistic composition
+- Studio lighting
+- Neutral backgrounds
+- Emotional expressions
+
+**Fashion:**
+
+- Luxury editorial campaigns
+- Architectural backgrounds
+- High-fashion styling
+- Dramatic but realistic lighting
+
+**Commercial and product:**
+
+- Premium watches
+- Perfumes
+- Skincare
+- Luxury accessories
+- Minimal product compositions
+
+Maintain consistent color grading within each project.
+
+Avoid distorted faces, unnatural hands, obvious AI artifacts, watermarked photographs, and broken external image URLs.
+
+Do not use random unrelated image placeholders.
+
+Maintain a central asset manifest with image paths, categories, alt text, and credits where required.
+
+Use responsive image sizes and optimized WebP/AVIF assets where possible.
+
+## 17. Responsive design
+
+Design and test specifically for:
+
+- 1920px desktop
+- 1440px desktop
+- 1280px laptop
+- 1024px tablet
+- 768px tablet
+- 430px mobile
+- 390px mobile
+- 360px mobile
+
+Do not simply shrink the desktop design.
+
+Create intentional mobile compositions with:
+
+- Readable typography
+- Carefully adjusted image crops
+- Touch-friendly controls
+- Mobile-specific navigation
+- Simplified motion
+- Swipeable galleries
+- No unintended horizontal overflow
+- Comfortable section spacing
+- Accessible booking forms
+
+The mobile experience must feel equally premium.
+
+## 18. Performance optimization
+
+Photography websites are image-intensive, so performance must be treated as a core feature.
+
+Implement:
+
+- Critical hero image preloading
+- Lazy loading for below-the-fold images
+- Responsive srcset and sizes where available
+- Explicit image dimensions or aspect ratios
+- Image compression
+- WebP/AVIF support
+- Font optimization
+- Route-level code splitting
+- Minimal JavaScript bundles
+- Reusable animation components
+- Cleanup of animation listeners and observers
+- Appropriate caching when deployment supports it
+
+Do not preload the entire gallery.
+
+Do not use heavy WebGL or Three.js effects unless absolutely necessary.
+
+Target the following under appropriate production testing conditions:
+
+- Lighthouse Performance: 90+
+- Accessibility: 95+
+- Best Practices: 95+
+- SEO: 95+
+- LCP: 2.5 seconds or less
+- CLS: 0.1 or less
+- INP: 200 milliseconds or less
+
+Treat these as performance goals, not guaranteed results. Report actual measurements only if tested.
+
+## 19. SEO and accessibility
+
+Implement:
+
+- Unique page titles
+- Meta descriptions
+- Open Graph metadata
+- Social sharing images
+- Semantic HTML
+- Proper H1, H2, and H3 hierarchy
+- Meaningful photograph alt text
+- Clean project URLs
+- Sitemap and robots configuration
+- Canonical URLs once the production domain is known
+- Structured data appropriate for the photography studio
+- Accessible form labels
+- Visible focus states
+- Keyboard navigation
+- Sufficient color contrast
+- Reduced-motion support
+
+Avoid keyword stuffing, fabricated business details, and misleading structured data.
+
+Prepare optional analytics integration for Google Analytics and Search Console without inserting fake tracking IDs.
+
+## 20. Code architecture
+
+Organize the code cleanly into:
+
+- Components
+- Layouts
+- Pages
+- Sections
+- Hooks
+- Animations
+- Data
+- Configuration
+- Assets
+- Styles
+- Utilities
+
+Create reusable components for:
+
+- Header
+- Mobile navigation
+- Preloader
+- Section heading
+- Project thumbnail
+- Editorial image
+- Image reveal
+- Portfolio filter
+- Lightbox
+- Service index
+- Testimonial slider
+- Booking form
+- Page transition
+- Footer
+- SEO metadata
+
+Keep studio branding, project data, services, testimonials, journal content, and contact information separate from UI components.
+
+Include a README explaining setup, customization, image replacement, integration requirements, and deployment.
+
+## 21. Implementation checkpoints
+
+Build the website in the following order.
+
+**Checkpoint 1 — Design foundation**
+
+Implement the brand system, typography, global spacing, layout, navigation, and responsive foundation.
+
+**Checkpoint 2 — Homepage**
+
+Complete all homepage sections with curated photography and editorial layouts.
+
+**Checkpoint 3 — Internal pages**
+
+Build portfolio, project details, studio, services, journal, and booking pages.
+
+**Checkpoint 4 — Functionality**
+
+Implement filters, galleries, lightbox, navigation, forms, and all relevant interactive elements.
+
+**Checkpoint 5 — Motion**
+
+Add carefully controlled cinematic animations and reduced-motion fallbacks.
+
+**Checkpoint 6 — Optimization**
+
+Improve responsive images, bundle size, typography loading, accessibility, and SEO.
+
+**Checkpoint 7 — Final quality assurance**
+
+Check:
+
+- All navigation links
+- All buttons and CTAs
+- All project detail pages
+- Portfolio filters
+- Lightbox interactions
+- Form validation
+- Mobile navigation
+- Image loading
+- Responsive layouts
+- Browser back and forward behavior
+- Keyboard accessibility
+- Console errors
+- Production build errors
+- Missing assets
+- Horizontal overflow
+
+Resolve issues before considering the implementation complete.
+
+## 22. Final instructions
+
+Do not stop after creating a simple landing page.
+
+Do not respond only with a design plan.
+
+Build the complete working website with all public-facing pages and interactions described above.
+
+Prioritize visual quality, coherent art direction, realistic photography, smooth performance, and functional user experience.
+
+Do not add unnecessary features that dilute the studio's premium identity.
+
+Use creative judgment to make each section distinctive without sacrificing usability.
+
+The final website should look like a professionally art-directed photography experience that could be presented to a premium international photography client.
+
+The result should feel timeless rather than trendy, artistic rather than decorative, cinematic rather than flashy, and luxurious rather than artificially expensive.
+
+Start implementing the actual website now.

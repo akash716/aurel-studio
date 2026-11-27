@@ -1,0 +1,6 @@
+{
+  "name": "AUREL STUDIO — Luxury Photography & Visual Storytelling",
+  "description": "An independent luxury photography and visual storytelling studio capturing weddings, portraits, fashion editorials, and commercial campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
